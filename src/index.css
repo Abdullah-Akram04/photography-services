@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+        "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+        "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+        monospace;
+}
+
+.main-1 {
+    padding: 0;
+    margin: 0;
+    background-image: url("./components/assets/Background.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    color: white;
+}
+.para {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 32px;
+}
+.para em {
+    font-weight: 32px;
+    font-weight: bold;
+    color: white;
+}
+.nav-item {
+    display: flex;
+    flex-direction: row;
+    padding: 10px 20px;
+    margin-left: 16px;
+    gap: 16px;
+    cursor: pointer;
+    list-style-type: none;
+}
+.btn {
+    padding: 10px 20px;
+    background-color: rgb(242, 190, 33);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+}
+
+.img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.service-heading {
+    font-size: 32px;
+    color: #008080;
+    text-decoration: underline;
+}
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: antiquewhite;
+}
+
+.service-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 800px; /* Adjust according to your needs */
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.img {
+    width: 50px; /* Adjust icon size */
+    height: auto;
+}
+
+.content {
+    text-align: left;
+}
+
+h5 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.para-list {
+    margin-top: 5px;
+}
+
+.video-item {
+    width: 100%;
+    height: 100vh;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.video-item {
+    position: relative;
+}
+
+.heading-1 {
+    text-align: center; /* Center align the heading */
+    margin-bottom: 24px;
+    background-color: antiquewhite;
+    padding: 20px; /* Add padding to make sure background color is visible */
+}
+
+.heading-text {
+    font-size: 32px;
+    color: #008080; /* Set color of heading */
+    text-decoration: underline; /* Underline only the heading */
+}
+
+.bundles-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: start; /* Align items to the top of the grid */
+    padding: 64px;
+}
+
+.list-item ul {
+    list-style-type: none; /* Remove list bullets */
+    padding: 0;
+    margin: 0;
+    text-align: left; /* Left align the text */
+}
+
+.list-item li {
+    margin-bottom: 8px; /* Gap between list items */
+    font-size: 18px;
+}
+
+.icons {
+    text-align: center;
+}
+
+.icons .img {
+    margin-bottom: 16px; /* Gap between images */
+    width: 50px; /* Set width of icons */
+    height: 50px; /* Set height of icons */
+}
+
+.icons p {
+    margin-top: 16px; /* Gap between icons and paragraph */
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left; /* Left align the paragraph */
+}
